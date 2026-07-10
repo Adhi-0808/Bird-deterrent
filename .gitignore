@@ -1,0 +1,24 @@
+# Datasets
+dataset/
+data/
+ds1/
+unified_dataset/
+*.jpg
+*.png
+
+# Model Weights & Outputs
+runs/
+results/
+*.pt
+*.tflite
+*.onnx
+*.mp4
+*.avi
+*.webm
+
+# Python Environment Artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.h5

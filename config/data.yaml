@@ -1,0 +1,6 @@
+path: C:\Users\adhim\Documents\ADHI\bird_det\unified_dataset
+train: images/train
+val: images/val
+
+nc: 7
+names: ['crow', 'mynah', 'parakeet', 'peacock', 'pigeon', 'sparrow', 'unknown']
